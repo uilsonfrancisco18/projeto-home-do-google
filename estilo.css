@@ -1,0 +1,146 @@
+body {
+    height: 100vh; /* altura do body, preeche 100% da altura da tela */
+    display: flex;/* deixa o contêiner flexível para usar flaxblox  */
+    justify-content: center;/* centralisar no centro e horizontalmente */
+    align-items: center;/* centralizar os elementos no centro verticalmente */
+    flex-direction: column;/* dereção dos itens no eixo vertical */
+    margin: 0; /* removerdor de margens */
+    font-family: Arial, sans-serif;/* fonte pradão do documento */
+    position: relative;/* essencial para posicionamentos absolutos dentro do body */
+}
+
+.google-container {
+    flex-grow: 1;/* faz o contêiner crescer para preecher todo espaço dentro disponíel dentro do eixo principal  */
+    display: flex;
+    flex-direction: column; /* dereção dos itens no eixo vertical */
+    align-items: center; 
+    justify-content: center;
+    width: 100%; /* faz o contêiner ocupar 100% da largura disponível*/
+}
+
+.logo-google {
+    margin-bottom: 20px; /* adiciona um espaço de 20px abaixo da logo*/
+}
+
+.clicavel {
+    width: 584px; /* define a largura do contêiner */
+    height: 46px; /*altura do contêiner*/
+    border: 1px solid #dfe1e5; /* adiciona uma borda a barra de pesquisa*/
+    border-radius: 24px; /* arrendonda as bordas*/
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28); /*Aplica uma sombra suave ao redor do contêiner, criando um efeito de profundidade.*/
+    padding: 0 10px; /* Adiciona pixels de espaçamentos nas laterais esquerda e direita do contêiner*/
+    display: flex; /* usa flaxbox para posicionar os itens dentro do contêiner */
+    align-items: center; /* alinhas os itens dentro do contêiner "clivavel" */
+}
+
+.search-form {
+    display: flex; /*torna o formulário um contêiner flexívl*/
+    align-items: center;/* alinha os itens no centro verticalmente*/
+    flex-grow: 1; /*Faz o formulário crescer para preencher o espaço disponível.*/
+    gap: 12px; /*  define um espaçamento entre os itens do formalários  */
+}
+
+.search-input {
+    flex-grow: 1; /*preecher espaço total restante do contêiner*/
+    border: none; /*remove a borda padrão*/
+    outline: none; /*Remove o contorno que aparece ao focar no campo de entrada.*/
+    font-size: 16px; /* define o tamnho da fonte*/
+    padding: 0 10px; /* espaçamento a esquerda e à direita do campo de entrada.*/
+}
+
+.icon-lupa,
+.icon-teclado,
+.icon-micro,
+.icon-foto {
+    width: 20px; /*Define o tamanho das imagens dos ícones.*/
+    height: 20px;/*Define o tamanho das imagens dos ícones.*/
+    cursor: pointer; /* deixa de ser uma cetinha e passa a ser uma mãozinha*/
+    margin-right: 10px; /* espaçamento a direita dos ícones*/
+    cursor: pointer;
+}
+
+.clicavel:focus-within { /*Ao clicar ou navegar com o teclado para o campo de entrada (<input>), o estilo do contêiner muda, indicando visualmente que ele está ativo.*/
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.4); /*muda a sombra quando vc passa o mouse por cima*/
+    border-color: #f8f9fa; /*quando esse formulário estiver em foco mudara para essa cor*/
+}
+
+.secundarios {
+    justify-content: center; /* centraliza o eslemntos dentro do contêiner secundarios*/
+    display: flex; /* tornar o display fexível */
+    margin-top: 20px; /*adiciona um espaço acima dos itens dentro do contêiner secundarios */
+    gap: 16px; /*Define um espaço de 16px entre os itens dentro do contêiner secundarios.*/
+}
+
+.sec-prim,
+.sec-segun {
+    background-color: #f8f9fa; /* cor de fundo*/
+    border: 1px solid #f8f9fa; /* largura da borda*/
+    border-radius: 4px; /*arredondamento da borda*/
+    padding: 10px 18px; /*espaçamento a esquerda e a direita*/
+    font-size: 14px; /*tamanho da fonte*/
+    color: #3c4043;/*cor*/
+    cursor: pointer;/* deixa de ser uma seta e passa ser um mãozinha*/
+}
+
+.sec-prim p,
+.sec-segun p {
+    margin: 0; /*remover todas margens */
+}
+
+.top-nav {
+    position: absolute; /*posiciona o top-nav de forma absoluta*/
+    top: 15px; /* 15 px em relação ao topo*/
+    right: 15px; /* 15 px em relação a direita*/
+    display: flex; /*contêiner flexivel*/
+    align-items: center;/*alinha os itens a centro verticalmente*/
+    gap: 15px;/*espaçamento entre os itens de navegação.*/
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: #000;
+    font-size: 13px;
+}
+
+.top-nav .icon {
+    max-width: 25px; /* largura maxíma*/
+    height: auto;
+}
+
+.top-nav .profile-pic {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.Rodap-google {
+    width: 100%;
+    background-color: #f2f2f2;
+    color: #70757a;
+    font-size: 14px;
+    padding: 15px 30px; /*espaço entre o elemento e sua borda*/
+}
+
+.pais-rodape {
+    border-bottom: 1px solid #dadce0;
+    padding-bottom: 15px;  /* define a  margen superior de um elemento  */
+    margin-bottom: 15px; /* define a  margen inferior de um elemento  */
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between; /* é usado no CSS para alinhar elementos dentro de um contêiner flexível ou grid ao longo do eixo principal*/
+    flex-wrap: wrap; /*serve muito para layouts responsivos, pois ele quebra a linha quando necessario*/
+}
+
+.footer-links a {
+    color: #70757a;
+    text-decoration: none;
+    margin-right: 25px; /*margem a direita*/
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+/* ... */
